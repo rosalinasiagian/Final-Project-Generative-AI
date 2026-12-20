@@ -1,6 +1,6 @@
 # Asisten Resep Masakan Indonesia (Fine-Tuning Local LLM)
 
-Final Project Generative AI (CAK4KBB3), Universitas Telkom.
+Final Project Generative AI.
 
 Model **Qwen2.5-1.5B-Instruct** di-fine-tune dengan **QLoRA** menggunakan resep rumahan Indonesia (Cookpad, Kaggle) agar bisa membuat resep berformat **Judul – Bahan – Cara Membuat** dari daftar bahan. Model dikonversi ke **GGUF Q4_K_M** lalu dijalankan secara lokal dengan **Ollama** dan antarmuka **Streamlit**.
 

@@ -1,0 +1,14 @@
+# environment & sistem
+.venv/
+__pycache__/
+.DS_Store
+~$*
+
+# file besar (model ada di Google Drive)
+*.gguf
+
+# file pendukung laporan (tidak diunggah)
+*.docx
+*.drawio
+*.bib
+gambar_laporan/

@@ -1,5 +1,4 @@
-# Asisten Resep Masakan Indonesia
-# Fine-Tuning Local LLM
+# Asisten Resep Masakan Indonesia (Fine-Tuning Local LLM)
 
 Final Project Generative AI (CAK4KBB3), Universitas Telkom.
 
